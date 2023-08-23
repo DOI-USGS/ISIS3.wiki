@@ -32,4 +32,6 @@ As described above, we will release on a three month cadence. Releases will be l
 | 7.2.0_RC | Release Candidate | 11.7.22 |
 | 7.2.0 | Release | 03.21.23 |
 | 8.0.0 | LTS Release | 8.2.23 |
-| 8.1.0 | LTS Release | 11.2.23 |
+| 8.1.0 | Release | 11.2.23 |
+| 9.0.0 | LTS Release | 8.2.24 |
+| 8.0.* | LTS End of Life | 2.2.25 |
