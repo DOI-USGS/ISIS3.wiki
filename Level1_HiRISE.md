@@ -57,24 +57,6 @@ applications you will need to use to perform this procedure:
   - [hical](http://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/hical/hical.html)
     : radiometrically calibrates HiRISE channel images
 
-#### Note on `hical` datasets
-
-The `hical` program requires a set of radiometric calibration files which may not be downloaded when you run `downloadIsisData`.  This is because the download script filters out csv files from consideration.  The required files must exist in `${ISISDATA}/mro/calibration/matrices`.
-
-To download the required CSV files, open up the `downloadIsisData` script.  If using conda, this is likely in your environment at `~/miniconda3/envs/isis/bin/downloadIsisData`.  Use `which downloadIsisData` to find the location if using a `bash` terminal.
-
-Inside the file at approximately [line 41](https://github.com/DOI-USGS/ISIS3/blob/dev/isis/scripts/downloadIsisData#L41), remove this entry to stop filtering. 
-
-    '- *.csv',
-
-Next, re-run `downloadIsisData`.
-
-    downloadIsisData mro $ISISDATA --include='calibration/**'
-
-`${ISISDATA}/mro/calibration/matrices` should now have all required files.  Return the filter to the script.  Otherwise, be aware a conda update may revert it back to it's CM configuration.
-
-Re-run your previous hical command. 
-
 <span id="Channel-Stitching"></span>
 
 ## Channel Stitching [¶](#Channel-Stitching-)
