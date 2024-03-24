@@ -272,7 +272,7 @@ This step will update the ISIS documentation on our [website](https://isis.astro
 
 * Add new version path to [menu.xsl](https://github.com/DOI-USGS/ISIS3/blob/dev/isis/src/docsys/build/menu.xsl#L105)
 
-* Update [redirect.xml](redirect.xml) to the latest version 
+* Update [redirect.xml](https://github.com/DOI-USGS/ISIS3/blob/dev/isis/src/docsys/build/redirect.xml#L19) to the latest version 
 
 * Perform a local build (not a conda build) using the instructions available [here](https://github.com/DOI-USGS/ISIS3/wiki/Developing-ISIS3-with-cmake) 
 
