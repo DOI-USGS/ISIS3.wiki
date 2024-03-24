@@ -265,11 +265,14 @@ This step covers creating the builds and the installation environments of ISIS f
 
 **This step is only done for standard feature releases.** 
 
-This step will update the ISIS documentation on our [website](https://isis.astrogeology.usgs.gov/UserDocs/) for our users worldwide. These commands must be run as isis3mgr for permission purposes. 
+This step will update the ISIS documentation on our [website](https://isis.astrogeology.usgs.gov/UserDocs/) for our users worldwide. 
 
 
 ### Part A: Build the documentation 
 
+* Add new version path to [menu.xsl](https://github.com/DOI-USGS/ISIS3/blob/dev/isis/src/docsys/build/menu.xsl#L105)
+
+* Update [redirect.xml](redirect.xml) to the latest version 
 
 * Perform a local build (not a conda build) using the instructions available [here](https://github.com/DOI-USGS/ISIS3/wiki/Developing-ISIS3-with-cmake) 
 
