@@ -124,7 +124,7 @@ Example of the contents of a PVL file for the *grid* algorithm:
     Object = AutoSeed
       Group = PolygonSeederAlgorithm
         Name = Grid
-        Minimum Thickness = 0.0
+        MinimumThickness = 0.0
         MinimumArea = 100000000
         XSpacing = 10000
         YSpacing = 10000
@@ -136,7 +136,7 @@ Example of the contents of a PVL file for the *limit* algorithm:
     Object = AutoSeed
       Group = PolygonSeederAlgorithm
         Name = Limit
-        Minimum Thickness = 0.0
+        MinimumThickness = 0.0
         MinimumArea = 100000000
         MajorAxisPoints = 6
         MinorAxisPoints = 3
@@ -148,7 +148,7 @@ Example of the contents of a PVL file for the *strip* algorithm:
     Object = AutoSeed
       Group = PolygonSeederAlgorithm
         Name = Strip
-        Minimum Thickness = 0.0
+        MinimumThickness = 0.0
         MinimumArea = 100000000
         XSpacing = 10000
         YSpacing = 10000
