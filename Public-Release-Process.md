@@ -1,3 +1,6 @@
+This Doc on the ISIS GitHub Wiki is depreciated.  Please view on the [Astrogeology Software Docs Website](https://astrogeology.usgs.gov/docs/how-to-guides/software-management/public-release-process/)
+
+
 This document explains the release process for Official Releases, Release Candidates and custom builds (for example: missions). 
 
   
