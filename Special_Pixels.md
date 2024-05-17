@@ -1,1 +1,1 @@
-## This page has moved. Please see https://DOI-USGS.github.io/ISIS3/gh-pages/Special_Pixels.html
+Refer to https://astrogeology.usgs.gov/docs/concepts/isis-fundamentals/special-pixels/
