@@ -1,1 +1,1 @@
-## This page has moved. Please see https://USGS-Astrogeology.github.io/ISIS3/gh-pages/ISIS_Cube_Format.html
+refer to https://astrogeology.usgs.gov/docs/concepts/isis-fundamentals/cube-format/
