@@ -1,1 +1,1 @@
-## This page has moved. Please see https://DOI-USGS.github.io/ISIS3/gh-pages/Core_Base_and_Multiplier.html
+refer to https://astrogeology.usgs.gov/docs/concepts/isis-fundamentals/cube-format/#core-base-and-multiplier-basics
