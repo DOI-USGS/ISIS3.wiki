@@ -1,1 +1,1 @@
-## This page has moved. Please see https://DOI-USGS.github.io/ISIS3/gh-pages/The_Power_of_Spatial_Filters.html
+refer to https://astrogeology.usgs.gov/docs/concepts/image-processing/the-power-of-spatial-filters/
