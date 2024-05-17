@@ -1,1 +1,1 @@
-## This page has moved. Please see https://DOI-USGS.github.io/ISIS3/gh-pages/Removing_Striping_Noise_from_Image_Data.html
+refer to https://astrogeology.usgs.gov/docs/how-to-guides/image-processing/removing-striping-noise/
